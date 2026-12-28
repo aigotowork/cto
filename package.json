@@ -5,13 +5,13 @@
   "type": "module",
   "license": "MIT",
   "author": "aigotowork",
-  "homepage": "https://github.com/aigotowork/CTO#readme",
+  "homepage": "https://github.com/aigotowork/cto#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/aigotowork/CTO.git"
+    "url": "git+https://github.com/aigotowork/cto.git"
   },
   "bugs": {
-    "url": "https://github.com/aigotowork/CTO/issues"
+    "url": "https://github.com/aigotowork/cto/issues"
   },
   "keywords": [
     "claude-code",

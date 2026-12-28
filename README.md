@@ -14,7 +14,7 @@
 Want your coding agent (Codex, Cursor, OpenCode, Windsurf, Claude Code, etc.) to install `cto`, inspect your interrupted Claude sessions, and take over automatically? Paste this single line to your agent:
 
 ```text
-Read [https://raw.githubusercontent.com/aigotowork/CTO/main/SKILL.md](https://raw.githubusercontent.com/aigotowork/CTO/main/SKILL.md) and use CTO to inspect my interrupted Claude Code sessions and continue the work.
+Read https://raw.githubusercontent.com/aigotowork/cto/main/SKILL.md and use CTO to inspect my interrupted Claude Code sessions and continue the work.
 ```
 
 Once installed, any agent can also self-discover all capabilities locally via `cto --help`, `cto skill`, or `cto skill --json`.
@@ -69,7 +69,7 @@ Requires **Node.js >= 20**.
 ### One-command install from GitHub (Recommended)
 
 ```bash
-npm install -g github:aigotowork/CTO
+npm install -g github:aigotowork/cto
 
 # Verify
 cto --version
@@ -78,14 +78,14 @@ cto --version
 Or run directly without global install:
 
 ```bash
-npx github:aigotowork/CTO list --failed-only
+npx github:aigotowork/cto list --failed-only
 ```
 
 ### From source
 
 ```bash
-git clone [https://github.com/aigotowork/CTO.git](https://github.com/aigotowork/CTO.git)
-cd CTO
+git clone [https://github.com/aigotowork/cto.git](https://github.com/aigotowork/cto.git)
+cd cto
 npm install && npm run build && npm link
 ```
 

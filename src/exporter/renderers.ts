@@ -473,7 +473,7 @@ export function renderAgentSkillGuide(): string {
   return `---
 name: cto
 description: Normalize, compress, redact, and hand off Claude Code (~/.claude/) sessions, subagents, and multi-phase workflows to ANY coding agent (OpenCode, Codex, Cursor, Windsurf, Aider, Claude Code).
-repository: https://github.com/aigotowork/CTO
+repository: https://github.com/aigotowork/cto
 ---
 
 # CTO — Claude Session Context Normalizer & Universal Agent Handoff
@@ -535,7 +535,7 @@ export function getAgentSkillManifest(): Record<string, unknown> {
   return {
     name: "cto",
     version: "1.0.0",
-    repository: "https://github.com/aigotowork/CTO",
+    repository: "https://github.com/aigotowork/cto",
     purpose:
       "Normalize Claude Code (~/.claude/) sessions, subagents, and multi-phase workflows into a 3-tier, secret-redacted Context Bundle for any AI coding agent.",
     tiers: {
@@ -560,9 +560,9 @@ export function getAgentSkillManifest(): Record<string, unknown> {
       { name: "skill", aliases: ["skills"], usage: "cto skill [show|install <dir>] [--json]", purpose: "Print or install the CTO Agent Skill & capability guide." },
     ],
     resources: {
-      readme: "https://github.com/aigotowork/CTO",
-      skillRawUrl: "https://raw.githubusercontent.com/aigotowork/CTO/main/SKILL.md",
-      llmsTxtUrl: "https://raw.githubusercontent.com/aigotowork/CTO/main/llms.txt",
+      readme: "https://github.com/aigotowork/cto",
+      skillRawUrl: "https://raw.githubusercontent.com/aigotowork/cto/main/SKILL.md",
+      llmsTxtUrl: "https://raw.githubusercontent.com/aigotowork/cto/main/llms.txt",
       architectureDoc: "docs/ARCHITECTURE.md",
       dataFormatDoc: "docs/DATA_FORMAT.md",
     },

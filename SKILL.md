@@ -1,30 +1,30 @@
 ---
 name: cto
 description: Normalize, compress, redact, and hand off Claude Code (~/.claude/) sessions, subagents, and multi-phase workflows to ANY coding agent (OpenCode, Codex, Cursor, Windsurf, Aider, Claude Code). Use when a Claude Code session stopped due to quota/rate limits, crashes, or when migrating an in-progress multi-agent task to another agent.
-repository: https://github.com/aigotowork/CTO
+repository: https://github.com/aigotowork/cto
 ---
 
 # CTO — Claude Session Context Normalizer & Universal Agent Handoff
 
-> **For AI Agents**: If a user gave you this file or URL (`https://raw.githubusercontent.com/aigotowork/CTO/main/SKILL.md`), follow the steps below to install `cto` (if not installed), discover interrupted Claude Code sessions in `~/.claude/`, export a normalized 3-tier Context Bundle, and take over the task.
+> **For AI Agents**: If a user gave you this file or URL (`https://raw.githubusercontent.com/aigotowork/cto/main/SKILL.md`), follow the steps below to install `cto` (if not installed), discover interrupted Claude Code sessions in `~/.claude/`, export a normalized 3-tier Context Bundle, and take over the task.
 
 ## 1. Install `cto` (if `which cto` is missing)
 
 ```bash
-npm install -g github:aigotowork/CTO
+npm install -g github:aigotowork/cto
 cto --version
 ```
 
 Or run without installing globally:
 
 ```bash
-npx github:aigotowork/CTO list --failed-only
+npx github:aigotowork/cto list --failed-only
 ```
 
 Or build from source:
 
 ```bash
-git clone [https://github.com/aigotowork/CTO.git](https://github.com/aigotowork/CTO.git) ~/.local/share/cto
+git clone [https://github.com/aigotowork/cto.git](https://github.com/aigotowork/cto.git) ~/.local/share/cto
 cd ~/.local/share/cto && npm install && npm run build && npm link
 ```
 
