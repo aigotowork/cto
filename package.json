@@ -1,0 +1,65 @@
+{
+  "name": "cto",
+  "version": "1.0.0",
+  "description": "Normalize Claude Code (~/.claude/) sessions, subagents, and multi-phase workflows into a compact, secret-redacted 3-tier Context Bundle and handoff prompt for any AI coding agent (Codex, Cursor, OpenCode, Windsurf, Aider).",
+  "type": "module",
+  "license": "MIT",
+  "author": "aigotowork",
+  "homepage": "https://github.com/aigotowork/CTO#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aigotowork/CTO.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aigotowork/CTO/issues"
+  },
+  "keywords": [
+    "claude-code",
+    "claude-session-export",
+    "context-handoff",
+    "ai-coding-agent",
+    "opencode",
+    "codex",
+    "cursor",
+    "multi-agent",
+    "workflow-recovery",
+    "context-compression",
+    "agent-skill",
+    "cli"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "cto": "dist/cli/index.js"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "SKILL.md",
+    "llms.txt",
+    "LICENSE",
+    "docs"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/cli/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "pnpm run build && node --test dist/test/*.test.js",
+    "clean": "rm -rf dist"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.8.0"
+  },
+  "dependencies": {
+    "@opencode/client": "^2.6.7"
+  }
+}
