@@ -66,17 +66,28 @@ CTO normalizes `~/.claude/` into `<output-dir>/.cto/` (default: `./.cto/`):
 
 Requires **Node.js >= 20**.
 
+### One-command install from GitHub (Recommended)
+
 ```bash
-git clone [https://github.com/aigotowork/CTO.git](https://github.com/aigotowork/CTO.git)
-cd CTO
-pnpm install && pnpm run build
-npm link
+npm install -g github:aigotowork/CTO
 
 # Verify
 cto --version
 ```
 
-*(Using npm instead of pnpm: `npm install && npm run build && npm link`.)*
+Or run directly without global install:
+
+```bash
+npx github:aigotowork/CTO list --failed-only
+```
+
+### From source
+
+```bash
+git clone [https://github.com/aigotowork/CTO.git](https://github.com/aigotowork/CTO.git)
+cd CTO
+npm install && npm run build && npm link
+```
 
 ---
 

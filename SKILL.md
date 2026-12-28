@@ -11,13 +11,22 @@ repository: https://github.com/aigotowork/CTO
 ## 1. Install `cto` (if `which cto` is missing)
 
 ```bash
-git clone [https://github.com/aigotowork/CTO.git](https://github.com/aigotowork/CTO.git) ~/.local/share/cto
-cd ~/.local/share/cto
-pnpm install && pnpm run build && npm link
+npm install -g github:aigotowork/CTO
 cto --version
 ```
 
-(If `pnpm` is unavailable, use `npm install && npm run build && npm link`.)
+Or run without installing globally:
+
+```bash
+npx github:aigotowork/CTO list --failed-only
+```
+
+Or build from source:
+
+```bash
+git clone [https://github.com/aigotowork/CTO.git](https://github.com/aigotowork/CTO.git) ~/.local/share/cto
+cd ~/.local/share/cto && npm install && npm run build && npm link
+```
 
 ## 2. Core Design Philosophy (3-Tier Progressive Disclosure)
 
